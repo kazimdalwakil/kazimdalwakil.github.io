@@ -15,10 +15,11 @@
 - title: Research Interests
   type: nested_list
   contents:
-    - title: Multimodal AI
-    - title: Computer Vision (CV)
-    - title: Medical Image Analysis
-    - title: Trustworthy AI
+    - title: Wireless Sensing and Communications
+    - title: Internet of Things (IoT)
+    - title: Signal Processing
+    - title: Ubiquitous and Pervasive Computing
+    - title: Next-Generation Wireless Networks (5G/6G)
 
 - title: Technical Skills
   type: nested_list
