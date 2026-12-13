@@ -20,7 +20,7 @@
         #     - "<b>Title</b>: DeepUS-ReconSeg++: Multi-Angle Ultrasound Reconstruction and Segmentation<br>
         #         A deep learning pipeline integrating deformable image registration, transformer-based cross-angle fusion, 
         #         and dual-task learning for simultaneous ultrasound reconstruction and segmentation. 
-        #         Achieved PSNR of 40.5966 dB, SSIM of 0.9592, Dice of 0.9273, and IoU of 0.8652 on a held-out test set."
+        #         dAchieved PSNR of 40.5966 dB, SSIM of 0.9592, Dice of 0.9273, and IoU of 0.8652 on a held-out test set."
 
     - title: Bachelor of Science in Computer Science
       institution: BRAC University, Dhaka, Bangladesh
